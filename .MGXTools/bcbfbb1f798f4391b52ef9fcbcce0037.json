@@ -16,7 +16,7 @@
         },
         "01": {
             "tab_id": "01",
-            "cwd": "/workspace/fastapi_template",
+            "cwd": "/workspace",
             "observer": {
                 "block": "Terminal",
                 "uuid": "db10a1a5-3377-44ad-ae13-b75d8d243da6",
