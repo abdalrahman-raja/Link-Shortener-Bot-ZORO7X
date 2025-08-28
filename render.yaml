@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: url-shortener-js
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TELEGRAM_BOT_TOKEN
+        value: 7614517999:AAGF_RzF7YSNDfWnfW-UERBI9tPOT3H-UNM
+      - key: API_BASE_URL
+        value: https://your-app.onrender.com
